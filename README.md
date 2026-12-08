@@ -36,8 +36,8 @@ The implementation uses:
 - std::unordered_map for fast orderID lookup
 
 #### Conceptually:
-    std::map<double, std::list<Order>> asks_;
-    std::map<double, std::list<Order>, std::greater<>> bids_;
+    std::map<uint64_t, std::list<Order>> asks_;
+    std::map<uint64_t, std::list<Order>, std::greater<>> bids_;
 
     std::unordered_map<OrderId, std::list<Order>::iterator> orderLookup_;
 
